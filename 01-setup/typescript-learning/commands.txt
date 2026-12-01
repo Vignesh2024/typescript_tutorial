@@ -1,0 +1,17 @@
+npx tsc --version  - checking ts version
+
+npx tsc file_name.ts - compile the code convert into javascript file 
+
+node index.js - run javascript code  
+
+npx tsc - compile ts code and create dist folder
+
+run command- node dist/index.js
+
+
+=============================================
+typescript - questions/answers
+=============================================
+Difference:
+- any – allows operations without checking.
+- unknown – requires checking before operations.
